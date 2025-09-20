@@ -1,0 +1,36 @@
+Id,status,com_name,city,state,postal_code,address,url,page
+0,1,AVA 55 Ninth,San Francisco,CA,94103,"55 Ninth Street, San Francisco, CA 94103",https://www.avaloncommunities.com/california/san-francisco-apartments/ava-55-ninth,page0.html
+1,1,AVA Nob Hill,San Francisco,CA,94109,"965 Sutter Street, San Francisco, CA 94109",https://www.avaloncommunities.com/california/san-francisco-apartments/ava-nob-hill,page1.html
+2,1,Avalon at Cahill Park,San Jose,CA,95126,"754 The Alameda, San Jose, CA 95126",https://www.avaloncommunities.com/california/san-jose-apartments/avalon-at-cahill-park,page2.html
+3,1,Avalon at Mission Bay,San Francisco,CA,94107,"255 King Street, San Francisco, CA 94107",https://www.avaloncommunities.com/california/san-francisco-apartments/avalon-at-mission-bay,page3.html
+4,1,Avalon Berkeley,Berkeley,CA,94710,"651 Addison Street, Berkeley, CA 94710",https://www.avaloncommunities.com/california/berkeley-apartments/avalon-berkeley,page4.html
+5,1,Avalon Campbell,Campbell,CA,95008,"508 Railway Avenue, Campbell, CA 95008",https://www.avaloncommunities.com/california/san-jose-apartments/avalon-campbell,page5.html
+6,1,Avalon Dogpatch,San Francisco,CA,94107,"800 Indiana Street, San Francisco, CA 94107",https://www.avaloncommunities.com/california/san-francisco-apartments/avalon-dogpatch,page6.html
+7,1,Avalon Dublin Station,Dublin,CA,94568,"5200 Iron Horse Parkway, Dublin, CA 94568",https://www.avaloncommunities.com/california/dublin-apartments/avalon-dublin-station,page7.html
+8,1,Avalon Fremont,Fremont,CA,94538,"39939 Stevenson Common, Fremont, CA 94538",https://www.avaloncommunities.com/california/fremont-apartments/avalon-fremont,page8.html
+9,0,Avalon Hayes Valley,San Francisco,CA,94102,"325 Octavia Street, San Francisco, CA 94102",https://www.avaloncommunities.com/california/san-francisco-apartments/avalon-hayes-valley,
+10,0,Avalon Morrison Park,San Jose,CA,95126,"899 Morrison Park Drive, San Jose, CA 95126",https://www.avaloncommunities.com/california/san-jose-apartments/avalon-morrison-park,
+11,0,Avalon Mountain View,Mountain View,CA,94041,"1600 Villa Street, Mountain View, CA 94041",https://www.avaloncommunities.com/california/mountain-view-apartments/avalon-mountain-view,
+12,0,Avalon Ocean Avenue,San Francisco,CA,94112,"1200 Ocean Avenue, San Francisco, CA 94112",https://www.avaloncommunities.com/california/san-francisco-apartments/avalon-ocean-avenue,
+13,0,Avalon on the Alameda,San Jose,CA,95126,"1300 The Alameda, San Jose, CA 95126",https://www.avaloncommunities.com/california/san-jose-apartments/avalon-on-the-alameda,
+14,0,Avalon Public Market,Emeryville,CA,94608,"6301 Shellmound Street, Emeryville, CA 94608",https://www.avaloncommunities.com/california/emeryville-apartments/avalon-public-market,
+15,0,Avalon San Bruno,San Bruno,CA,94066,"1099 Admiral Ct., San Bruno, CA 94066",https://www.avaloncommunities.com/california/san-bruno-apartments/avalon-san-bruno,
+16,0,Avalon Silicon Valley,Sunnyvale,CA,94085,"1257 Lakeside Drive, Sunnyvale, CA 94085",https://www.avaloncommunities.com/california/sunnyvale-apartments/avalon-silicon-valley,
+17,0,Avalon Sunset Towers,San Francisco,CA,94122,"Eight Locksley Avenue, San Francisco, CA 94122",https://www.avaloncommunities.com/california/san-francisco-apartments/avalon-sunset-towers,
+18,0,Avalon Towers on the Peninsula,Mountain View,CA,94040,"2400 West El Camino Real, Mountain View, CA 94040",https://www.avaloncommunities.com/california/mountain-view-apartments/avalon-towers-on-the-peninsula,
+19,0,Avalon Union City,Union City,CA,94587,"24 Union Square, Union City, CA 94587",https://www.avaloncommunities.com/california/union-city-apartments/avalon-union-city,
+20,0,Avalon Walnut Creek,Walnut Creek,CA,94597,"1001 Harvey Drive, Walnut Creek, CA 94597",https://www.avaloncommunities.com/california/walnut-creek-apartments/avalon-walnut-creek,
+21,0,Avalon Walnut Ridge,Walnut Creek,CA,94597,"121 Roble Rd., Walnut Creek, CA 94597",https://www.avaloncommunities.com/california/walnut-creek-apartments/avalon-walnut-ridge,
+22,0,Avalon West Dublin,Dublin,CA,94568,"7688 Saint Patrick Way, Dublin, CA 94568",https://www.avaloncommunities.com/california/dublin-apartments/avalon-west-dublin,
+23,0,Avalon Willow Glen,San Jose,CA,95125,"3200 Rubino Dr., San Jose, CA 95125",https://www.avaloncommunities.com/california/san-jose-apartments/avalon-willow-glen,
+24,0,eaves Creekside,Mountain View,CA,94041,"151 Calderon Avenue, Mountain View, CA 94041",https://www.avaloncommunities.com/california/mountain-view-apartments/eaves-creekside,
+25,0,eaves Dublin,Dublin,CA,94568,"7904 Fall Creek Road, Dublin, CA 94568",https://www.avaloncommunities.com/california/dublin-apartments/eaves-dublin,
+26,0,eaves Foster City,Foster City,CA,94404,"700 Marlin Avenue, Foster City, CA 94404",https://www.avaloncommunities.com/california/foster-city-apartments/eaves-foster-city,
+27,0,eaves Fremont,Fremont,CA,94539,"231 Woodcreek Commons, Fremont, CA 94539",https://www.avaloncommunities.com/california/fremont-apartments/eaves-fremont,
+28,0,eaves Mountain View at Middlefield,Mountain View,CA,94043,"555 West Middlefield Rd., Mountain View, CA 94043",https://www.avaloncommunities.com/california/mountain-view-apartments/eaves-mountain-view-at-middlefield,
+29,0,eaves Pacifica,Pacifica,CA,94044,"265 Gateway Drive, Pacifica, CA 94044",https://www.avaloncommunities.com/california/pacifica-apartments/eaves-pacifica,
+30,0,eaves Pleasanton,Pleasanton,CA,94588,"3650 Andrews Drive, Pleasanton, CA 94588",https://www.avaloncommunities.com/california/pleasanton-apartments/eaves-pleasanton,
+31,0,eaves San Jose,San Jose,CA,95132,"1895 N. Capitol Ave, San Jose, CA 95132",https://www.avaloncommunities.com/california/san-jose-apartments/eaves-san-jose,
+32,0,eaves Union City,Union City,CA,94587,"2175 Decoto Road, Union City, CA 94587",https://www.avaloncommunities.com/california/union-city-apartments/eaves-union-city,
+33,0,eaves Walnut Creek,Walnut Creek,CA,94597,"1445 Treat Blvd., Walnut Creek, CA 94597",https://www.avaloncommunities.com/california/walnut-creek-apartments/eaves-walnut-creek,
+34,0,eaves West Valley,San Jose,CA,95129,"700 Saratoga Ave., San Jose, CA 95129",https://www.avaloncommunities.com/california/san-jose-apartments/eaves-west-valley,

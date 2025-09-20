@@ -1,0 +1,197 @@
+Id,status,com_name,city,state,postal_code,address,url,page
+0,1,AVA 55 Ninth,San Francisco,CA,94103,"55 Ninth Street, San Francisco, CA 94103",https://www.avaloncommunities.com/california/san-francisco-apartments/ava-55-ninth,page0.html
+1,1,AVA Nob Hill,San Francisco,CA,94109,"965 Sutter Street, San Francisco, CA 94109",https://www.avaloncommunities.com/california/san-francisco-apartments/ava-nob-hill,page1.html
+2,1,Avalon at Cahill Park,San Jose,CA,95126,"754 The Alameda, San Jose, CA 95126",https://www.avaloncommunities.com/california/san-jose-apartments/avalon-at-cahill-park,page2.html
+3,1,Avalon at Mission Bay,San Francisco,CA,94107,"255 King Street, San Francisco, CA 94107",https://www.avaloncommunities.com/california/san-francisco-apartments/avalon-at-mission-bay,page3.html
+4,1,Avalon Berkeley,Berkeley,CA,94710,"651 Addison Street, Berkeley, CA 94710",https://www.avaloncommunities.com/california/berkeley-apartments/avalon-berkeley,page4.html
+5,1,Avalon Campbell,Campbell,CA,95008,"508 Railway Avenue, Campbell, CA 95008",https://www.avaloncommunities.com/california/san-jose-apartments/avalon-campbell,page5.html
+6,1,Avalon Dogpatch,San Francisco,CA,94107,"800 Indiana Street, San Francisco, CA 94107",https://www.avaloncommunities.com/california/san-francisco-apartments/avalon-dogpatch,page6.html
+7,1,Avalon Dublin Station,Dublin,CA,94568,"5200 Iron Horse Parkway, Dublin, CA 94568",https://www.avaloncommunities.com/california/dublin-apartments/avalon-dublin-station,page7.html
+8,1,Avalon Fremont,Fremont,CA,94538,"39939 Stevenson Common, Fremont, CA 94538",https://www.avaloncommunities.com/california/fremont-apartments/avalon-fremont,page8.html
+9,1,Avalon Hayes Valley,San Francisco,CA,94102,"325 Octavia Street, San Francisco, CA 94102",https://www.avaloncommunities.com/california/san-francisco-apartments/avalon-hayes-valley,page9.html
+10,1,Avalon Morrison Park,San Jose,CA,95126,"899 Morrison Park Drive, San Jose, CA 95126",https://www.avaloncommunities.com/california/san-jose-apartments/avalon-morrison-park,page10.html
+11,1,Avalon Mountain View,Mountain View,CA,94041,"1600 Villa Street, Mountain View, CA 94041",https://www.avaloncommunities.com/california/mountain-view-apartments/avalon-mountain-view,page11.html
+12,1,Avalon Ocean Avenue,San Francisco,CA,94112,"1200 Ocean Avenue, San Francisco, CA 94112",https://www.avaloncommunities.com/california/san-francisco-apartments/avalon-ocean-avenue,page12.html
+13,1,Avalon on the Alameda,San Jose,CA,95126,"1300 The Alameda, San Jose, CA 95126",https://www.avaloncommunities.com/california/san-jose-apartments/avalon-on-the-alameda,page13.html
+14,1,Avalon Public Market,Emeryville,CA,94608,"6301 Shellmound Street, Emeryville, CA 94608",https://www.avaloncommunities.com/california/emeryville-apartments/avalon-public-market,page14.html
+15,1,Avalon San Bruno,San Bruno,CA,94066,"1099 Admiral Ct., San Bruno, CA 94066",https://www.avaloncommunities.com/california/san-bruno-apartments/avalon-san-bruno,page15.html
+16,1,Avalon Silicon Valley,Sunnyvale,CA,94085,"1257 Lakeside Drive, Sunnyvale, CA 94085",https://www.avaloncommunities.com/california/sunnyvale-apartments/avalon-silicon-valley,page16.html
+17,1,Avalon Sunset Towers,San Francisco,CA,94122,"Eight Locksley Avenue, San Francisco, CA 94122",https://www.avaloncommunities.com/california/san-francisco-apartments/avalon-sunset-towers,page17.html
+18,1,Avalon Towers on the Peninsula,Mountain View,CA,94040,"2400 West El Camino Real, Mountain View, CA 94040",https://www.avaloncommunities.com/california/mountain-view-apartments/avalon-towers-on-the-peninsula,page18.html
+19,1,Avalon Union City,Union City,CA,94587,"24 Union Square, Union City, CA 94587",https://www.avaloncommunities.com/california/union-city-apartments/avalon-union-city,page19.html
+20,1,Avalon Walnut Creek,Walnut Creek,CA,94597,"1001 Harvey Drive, Walnut Creek, CA 94597",https://www.avaloncommunities.com/california/walnut-creek-apartments/avalon-walnut-creek,page20.html
+21,1,Avalon Walnut Ridge,Walnut Creek,CA,94597,"121 Roble Rd., Walnut Creek, CA 94597",https://www.avaloncommunities.com/california/walnut-creek-apartments/avalon-walnut-ridge,page21.html
+22,1,Avalon West Dublin,Dublin,CA,94568,"7688 Saint Patrick Way, Dublin, CA 94568",https://www.avaloncommunities.com/california/dublin-apartments/avalon-west-dublin,page22.html
+23,1,Avalon Willow Glen,San Jose,CA,95125,"3200 Rubino Dr., San Jose, CA 95125",https://www.avaloncommunities.com/california/san-jose-apartments/avalon-willow-glen,page23.html
+24,1,eaves Creekside,Mountain View,CA,94041,"151 Calderon Avenue, Mountain View, CA 94041",https://www.avaloncommunities.com/california/mountain-view-apartments/eaves-creekside,page24.html
+25,1,eaves Dublin,Dublin,CA,94568,"7904 Fall Creek Road, Dublin, CA 94568",https://www.avaloncommunities.com/california/dublin-apartments/eaves-dublin,page25.html
+26,1,eaves Foster City,Foster City,CA,94404,"700 Marlin Avenue, Foster City, CA 94404",https://www.avaloncommunities.com/california/foster-city-apartments/eaves-foster-city,page26.html
+27,1,eaves Fremont,Fremont,CA,94539,"231 Woodcreek Commons, Fremont, CA 94539",https://www.avaloncommunities.com/california/fremont-apartments/eaves-fremont,page27.html
+28,1,eaves Mountain View at Middlefield,Mountain View,CA,94043,"555 West Middlefield Rd., Mountain View, CA 94043",https://www.avaloncommunities.com/california/mountain-view-apartments/eaves-mountain-view-at-middlefield,page28.html
+29,1,eaves Pacifica,Pacifica,CA,94044,"265 Gateway Drive, Pacifica, CA 94044",https://www.avaloncommunities.com/california/pacifica-apartments/eaves-pacifica,page29.html
+30,1,eaves Pleasanton,Pleasanton,CA,94588,"3650 Andrews Drive, Pleasanton, CA 94588",https://www.avaloncommunities.com/california/pleasanton-apartments/eaves-pleasanton,page30.html
+31,1,eaves San Jose,San Jose,CA,95132,"1895 N. Capitol Ave, San Jose, CA 95132",https://www.avaloncommunities.com/california/san-jose-apartments/eaves-san-jose,page31.html
+32,1,eaves Union City,Union City,CA,94587,"2175 Decoto Road, Union City, CA 94587",https://www.avaloncommunities.com/california/union-city-apartments/eaves-union-city,page32.html
+33,1,eaves Walnut Creek,Walnut Creek,CA,94597,"1445 Treat Blvd., Walnut Creek, CA 94597",https://www.avaloncommunities.com/california/walnut-creek-apartments/eaves-walnut-creek,page33.html
+34,1,eaves West Valley,San Jose,CA,95129,"700 Saratoga Ave., San Jose, CA 95129",https://www.avaloncommunities.com/california/san-jose-apartments/eaves-west-valley,page34.html
+35,1,AVA RiNo,Denver,CO,80205,"2600 Lawrence Street, Denver, CO 80205",https://www.avaloncommunities.com/colorado/denver-apartments/ava-rino,page35.html
+36,1,Avalon Castle Rock at the Meadows,Castle Rock,CO,80109,"4300 Swanson Way, Castle Rock, CO 80109",https://www.avaloncommunities.com/colorado/castle-rock-apartments/avalon-castle-rock-at-the-meadows,page36.html
+37,1,Avalon Denver West,Lakewood,CO,80401,"14125 Denver West Circle, Lakewood, CO 80401",https://www.avaloncommunities.com/colorado/lakewood-apartments/avalon-denver-west,page37.html
+38,1,Avalon Flatirons,Lafayette,CO,80026,"235 E. South Boulder Rd., Lafayette, CO 80026",https://www.avaloncommunities.com/colorado/lafayette-apartments/avalon-flatirons,page38.html
+39,1,Avalon Governors Park,Denver,CO,80203,"200 E 7th Avenue, Denver, CO 80203",https://www.avaloncommunities.com/colorado/denver-apartments/avalon-governors-park,page39.html
+40,1,Avalon Red Rocks,Littleton,CO,80127,"13195 W Progress Cir, Littleton, CO 80127",https://www.avaloncommunities.com/colorado/littleton-apartments/avalon-red-rocks,page40.html
+41,1,Avalon Southlands,Aurora,CO,80016,"6855 South Langdale St, Aurora, CO 80016",https://www.avaloncommunities.com/colorado/aurora-apartments/avalon-southlands,page41.html
+42,1,Avalon Westminster Promenade,Westminster,CO,80020,"10651 Westminster Blvd, Westminster, CO 80020",https://www.avaloncommunities.com/colorado/westminster-apartments/avalon-westminster-promenade,page42.html
+43,1,Avalon New Canaan,New Canaan,CT,6840,"100 Avalon Drive East, New Canaan, CT 06840",https://www.avaloncommunities.com/connecticut/new-canaan-apartments/avalon-new-canaan,page43.html
+44,1,Avalon Wilton on River Road,Wilton,CT,6897,"25 River Road, Wilton, CT 06897",https://www.avaloncommunities.com/connecticut/wilton-apartments/avalon-wilton-on-river-road,page44.html
+45,1,AVA H Street,Washington,DC,20002,"318 I Street NE, Washington, DC 20002",https://www.avaloncommunities.com/district-of-columbia/washington-apartments/ava-h-street,page45.html
+46,1,AVA NoMa,Washington,DC,20002,"55 M St NE, Washington, DC 20002",https://www.avaloncommunities.com/district-of-columbia/washington-apartments/ava-noma,page46.html
+47,1,AVA Van Ness,Washington,DC,20008,"2950 Van Ness St. NW, Washington, DC 20008",https://www.avaloncommunities.com/district-of-columbia/washington-apartments/ava-van-ness,page47.html
+48,1,Avalon at Foxhall,Washington,DC,20016,"4100 Massachusetts Avenue N.W., Washington, DC 20016",https://www.avaloncommunities.com/district-of-columbia/washington-apartments/avalon-at-foxhall,page48.html
+49,1,Avalon at Gallery Place,Washington,DC,20001,"770 5th Street NW, Washington, DC 20001",https://www.avaloncommunities.com/district-of-columbia/washington-apartments/avalon-at-gallery-place,page49.html
+50,1,Avalon First and M,Washington,DC,20002,"1160 First Street NE, Washington, DC 20002",https://www.avaloncommunities.com/district-of-columbia/washington-apartments/avalon-first-and-m,page50.html
+51,1,Avalon the Albemarle,Washington,DC,20008,"4501 Connecticut Ave. NW, Washington, DC 20008",https://www.avaloncommunities.com/district-of-columbia/washington-apartments/avalon-the-albemarle,page51.html
+52,1,eaves Glover Park,Washington,DC,20007,"3850 Tunlaw Rd. NW, Washington, DC 20007",https://www.avaloncommunities.com/district-of-columbia/washington-apartments/eaves-glover-park,page52.html
+53,1,eaves Tunlaw Gardens,Washington,DC,20007,"3903 Davis Pl. NW, Washington, DC 20007",https://www.avaloncommunities.com/district-of-columbia/washington-apartments/eaves-tunlaw-gardens,page53.html
+54,1,The Statesman,Washington,DC,20006,"2020 F St. NW, Washington, DC 20006",https://www.avaloncommunities.com/district-of-columbia/washington-apartments/the-statesman,page54.html
+55,1,AVA Wheaton,Wheaton,MD,20902,"2425 Blueridge Avenue, Wheaton, MD 20902",https://www.avaloncommunities.com/maryland/wheaton-apartments/ava-wheaton,page55.html
+56,1,Avalon 555 President,Baltimore,MD,21202,"555 President Street, Baltimore, MD 21202",https://www.avaloncommunities.com/maryland/baltimore-apartments/avalon-555-president,page56.html
+57,1,Avalon Annapolis,Annapolis,MD,21401,"2494 Riva Road, Annapolis, MD 21401",https://www.avaloncommunities.com/maryland/annapolis-apartments/avalon-annapolis,page57.html
+58,1,Avalon Arundel Crossing,Linthicum Heights,MD,21090,"820 Concorde Circle, Linthicum Heights, MD 21090",https://www.avaloncommunities.com/maryland/linthicum-heights-apartments/avalon-arundel-crossing,page58.html
+59,1,Avalon at Fairway Hills,Columbia,MD,21044,"5441 Columbia Rd, Columbia, MD 21044",https://www.avaloncommunities.com/maryland/columbia-apartments/avalon-at-fairway-hills,page59.html
+60,1,Avalon at Grosvenor Station,North Bethesda,MD,20852,"10306 Strathmore Hall St, North Bethesda, MD 20852",https://www.avaloncommunities.com/maryland/north-bethesda-apartments/avalon-at-grosvenor-station,page60.html
+61,1,Avalon at Traville,North Potomac,MD,20850,"14240 Alta Oaks Drive, North Potomac, MD 20850",https://www.avaloncommunities.com/maryland/north-potomac-apartments/avalon-at-traville,page61.html
+62,1,Avalon Foundry Row,Owings Mills,MD,21117,"9830 Reisterstown Road, Owings Mills, MD 21117",https://www.avaloncommunities.com/maryland/owings-mills-apartments/avalon-foundry-row,page62.html
+63,1,Avalon Hunt Valley,Hunt Valley,MD,21030,"100 Shawan Road, Hunt Valley, MD 21030",https://www.avaloncommunities.com/maryland/hunt-valley-apartments/avalon-hunt-valley,page63.html
+64,1,Avalon Laurel,Laurel,MD,20707,"6900 Andersons Way, Laurel, MD 20707",https://www.avaloncommunities.com/maryland/laurel-apartments/avalon-laurel,page64.html
+65,1,Avalon Russett,Laurel,MD,20724,"8185 Scenic Meadow Dr., Laurel, MD 20724",https://www.avaloncommunities.com/maryland/laurel-apartments/avalon-russett,page65.html
+66,1,Avalon Towson,Towson,MD,21286,"2 East Joppa Road, Towson, MD 21286",https://www.avaloncommunities.com/maryland/towson-apartments/avalon-towson,page66.html
+67,1,eaves Columbia Town Center,Columbia,MD,21044,"10300 Hickory Ridge Road, Columbia, MD 21044",https://www.avaloncommunities.com/maryland/columbia-apartments/eaves-columbia-town-center,page67.html
+68,1,eaves Washingtonian Center,North Potomac,MD,20878,"15717 Winners Drive, North Potomac, MD 20878",https://www.avaloncommunities.com/maryland/north-potomac-apartments/eaves-washingtonian-center,page68.html
+69,1,Kanso Silver Spring,Silver Spring,MD,20910,"1203 Fidler Lane, Silver Spring, MD 20910",https://www.avaloncommunities.com/maryland/silver-spring-apartments/kanso-silver-spring,page69.html
+70,1,Kanso Twinbrook,Rockville,MD,20852,"12503 Ardennes Ave, Rockville, MD 20852",https://www.avaloncommunities.com/maryland/rockville-apartments/kanso-twinbrook,page70.html
+71,1,AVA Back Bay,Boston,MA,2199,"790 Boylston Street, Boston, MA 02199",https://www.avaloncommunities.com/massachusetts/boston-apartments/ava-back-bay,page71.html
+72,1,AVA North Point,Cambridge,MA,2141,"2 Leighton Street, Cambridge, MA 02141",https://www.avaloncommunities.com/massachusetts/cambridge-apartments/ava-north-point,page72.html
+73,1,AVA Somerville,Somerville,MA,2145,"445 Artisan Way, Somerville, MA 02145",https://www.avaloncommunities.com/massachusetts/somerville-apartments/ava-somerville,page73.html
+74,1,Avalon Acton,Acton,MA,1720,"1000 Avalon Drive, Acton, MA 01720",https://www.avaloncommunities.com/massachusetts/acton-apartments/avalon-acton,page74.html
+75,1,Avalon at Assembly Row,Somerville,MA,2145,"333 Great River Road, Somerville, MA 02145",https://www.avaloncommunities.com/massachusetts/somerville-apartments/avalon-at-assembly-row,page75.html
+76,1,Avalon at Bedford Center,Bedford,MA,1730,"200 Avalon Drive, Bedford, MA 01730",https://www.avaloncommunities.com/massachusetts/bedford-apartments/avalon-at-bedford-center,page76.html
+77,1,Avalon at Chestnut Hill,Chestnut Hill,MA,2467,"160 Boylston St, Chestnut Hill, MA 02467",https://www.avaloncommunities.com/massachusetts/chestnut-hill-apartments/avalon-at-chestnut-hill,page77.html
+78,1,Avalon at Lexington,Lexington,MA,2421,"100 Lexington Ridge Drive, Lexington, MA 02421",https://www.avaloncommunities.com/massachusetts/lexington-apartments/avalon-at-lexington,page78.html
+79,1,Avalon at Lexington Hills,Lexington,MA,2421,"1000 Main  Campus Drive, Lexington, MA 02421",https://www.avaloncommunities.com/massachusetts/lexington-apartments/avalon-at-lexington-hills,page79.html
+80,1,Avalon at Prudential Center,Boston,MA,2199,"770 Boylston Street, Boston, MA 02199",https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-at-prudential-center,page80.html
+81,1,Avalon at the Hingham Shipyard,Hingham,MA,2043,"152 Shipyard Drive, Hingham, MA 02043",https://www.avaloncommunities.com/massachusetts/hingham-apartments/avalon-at-the-hingham-shipyard,page81.html
+82,1,Avalon at The Pinehills,Plymouth,MA,2360,"1 Avalon Way, Plymouth, MA 02360",https://www.avaloncommunities.com/massachusetts/plymouth-apartments/avalon-at-the-pinehills,page82.html
+83,1,Avalon Bear Hill,Waltham,MA,2451,"1449 Main St., Waltham, MA 02451",https://www.avaloncommunities.com/massachusetts/waltham-apartments/avalon-bear-hill,page83.html
+84,1,Avalon Brighton,Boston,MA,2135,"139 Washington Street, Boston, MA 02135",https://www.avaloncommunities.com/massachusetts/brighton-apartments/avalon-brighton,page84.html
+85,1,Avalon Burlington,Burlington,MA,1803,"1 Arboretum Way, Burlington, MA 01803",https://www.avaloncommunities.com/massachusetts/burlington-apartments/avalon-burlington,page85.html
+86,1,Avalon Easton,South Easton,MA,2375,"60 Robert Drive, South Easton, MA 02375",https://www.avaloncommunities.com/massachusetts/easton-apartments/avalon-easton,page86.html
+87,1,Avalon Exeter,Boston,MA,2116,"77 Exeter Street, Boston, MA 02116",https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-exeter,page87.html
+88,1,Avalon Framingham,Framingham,MA,1701,"40 Riverpath Drive, Framingham, MA 01701",https://www.avaloncommunities.com/massachusetts/framingham-apartments/avalon-framingham,page88.html
+89,1,Avalon Marlborough,Marlborough,MA,1752,"1000 Bay Drive, Marlborough, MA 01752",https://www.avaloncommunities.com/massachusetts/marlborough-apartments/avalon-marlborough,page89.html
+90,1,Avalon Natick,Natick,MA,1760,"3 Chrysler Road, Natick, MA 01760",https://www.avaloncommunities.com/massachusetts/natick-apartments/avalon-natick,page90.html
+91,1,Avalon North Andover,North Andover,MA,1845,"88 High Street, North Andover, MA 01845",https://www.avaloncommunities.com/massachusetts/north-andover-apartments/avalon-north-andover,page91.html
+92,1,Avalon North Station,Boston,MA,2114,"1 Nashua Street, Boston, MA 02114",https://www.avaloncommunities.com/massachusetts/boston-apartments/avalon-north-station,page92.html
+93,1,Avalon Northborough,Northborough,MA,1532,"14  Avalon Drive, Northborough, MA 01532",https://www.avaloncommunities.com/massachusetts/northborough-apartments/avalon-northborough,page93.html
+94,1,Avalon Norwood,Norwood,MA,2062,"155 Lenox St, Norwood, MA 02062",https://www.avaloncommunities.com/massachusetts/norwood-apartments/avalon-norwood,page94.html
+95,1,Avalon Quincy,Quincy,MA,2169,"229 Quarry Street, Quincy, MA 02169",https://www.avaloncommunities.com/massachusetts/quincy-apartments/avalon-quincy,page95.html
+96,1,Avalon Residences at the Hingham Shipyard,Hingham,MA,2043,"319 Lincoln Street, Hingham, MA 02043",https://www.avaloncommunities.com/massachusetts/hingham-apartments/avalon-residences-at-the-hingham-shipyard,page96.html
+97,1,Avalon Saugus,Saugus,MA,1906,"861 Broadway, Saugus, MA 01906",https://www.avaloncommunities.com/massachusetts/saugus-apartments/avalon-saugus,page97.html
+98,1,Avalon Sudbury,Sudbury,MA,1776,"200 Bay Drive, Sudbury, MA 01776",https://www.avaloncommunities.com/massachusetts/sudbury-apartments/avalon-sudbury,page98.html
+99,1,Avalon Woburn,Woburn,MA,1801,"290 Mishawum Road, Woburn, MA 01801",https://www.avaloncommunities.com/massachusetts/woburn-apartments/avalon-woburn,page99.html
+100,1,eaves Burlington,Burlington,MA,1803,"One Farms Drive, Burlington, MA 01803",https://www.avaloncommunities.com/massachusetts/burlington-apartments/eaves-burlington,page100.html
+101,1,eaves Peabody,Peabody,MA,1960,"51 Keys Drive, Peabody, MA 01960",https://www.avaloncommunities.com/massachusetts/peabody-apartments/eaves-peabody,page101.html
+102,1,eaves Quincy,Quincy,MA,2169,"150 Quarry Street, Quincy, MA 02169",https://www.avaloncommunities.com/massachusetts/quincy-apartments/eaves-quincy,page102.html
+103,1,eaves Wilmington and Wilmington West,Wilmington,MA,1887,"1 Avalon Drive, Wilmington, MA 01887",https://www.avaloncommunities.com/massachusetts/wilmington-apartments/eaves-wilmington-and-wilmington-west,page103.html
+104,1,Kanso Milford,Milford,MA,1757,"17 Birch Street, Milford, MA 01757",https://www.avaloncommunities.com/massachusetts/milford-apartments/kanso-milford,page104.html
+105,1,Avalon at Edgewater,Edgewater,NJ,7020,"100 River Mews Ln, Edgewater, NJ 07020",https://www.avaloncommunities.com/new-jersey/edgewater-apartments/avalon-at-edgewater,page105.html
+106,1,Avalon at Florham Park,Florham Park,NJ,7932,"One Florence Drive, Florham Park, NJ 07932",https://www.avaloncommunities.com/new-jersey/florham-park-apartments/avalon-at-florham-park,page106.html
+107,1,Avalon at Wesmont Station,Wood-Ridge,NJ,7075,"100 Rosie Square, Wood-Ridge, NJ 07075",https://www.avaloncommunities.com/new-jersey/wood-ridge-apartments/avalon-at-wesmont-station,page107.html
+108,1,Avalon Bloomfield Station,Bloomfield,NJ,7003,"300 Glenwood Ave, Suite 1000, Bloomfield, NJ 07003",https://www.avaloncommunities.com/new-jersey/bloomfield-apartments/avalon-bloomfield-station,page108.html
+109,1,Avalon Bloomingdale,Bloomingdale,NJ,7403,"1000 Avalon Way, Bloomingdale, NJ 07403",https://www.avaloncommunities.com/new-jersey/bloomingdale-apartments/avalon-bloomingdale,page109.html
+110,1,Avalon Boonton,Boonton,NJ,7005,"1 Avalon Way, Boonton, NJ 07005",https://www.avaloncommunities.com/new-jersey/boonton-apartments/avalon-boonton,page110.html
+111,1,Avalon Cove,Jersey City,NJ,7310,"444 Washington Boulevard, Jersey City, NJ 07310",https://www.avaloncommunities.com/new-jersey/jersey-city-apartments/avalon-cove,page111.html
+112,1,Avalon Hoboken,Hoboken,NJ,7030,"800 Madison Street, Hoboken, NJ 07030",https://www.avaloncommunities.com/new-jersey/hoboken-apartments/avalon-hoboken,page112.html
+113,1,Avalon Maplewood,Maplewood,NJ,7040,"200 Boyden Avenue, Maplewood, NJ 07040",https://www.avaloncommunities.com/new-jersey/maplewood-apartments/avalon-maplewood,page113.html
+114,1,Avalon Montville,Pine Brook,NJ,7058,"85 Bloomfield Ave, Pine Brook, NJ 07058",https://www.avaloncommunities.com/new-jersey/montville-apartments/avalon-montville,page114.html
+115,1,Avalon North Bergen,North Bergen,NJ,7047,"5665 Kennedy Blvd., Ste 1, North Bergen, NJ 07047",https://www.avaloncommunities.com/new-jersey/north-bergen-apartments/avalon-north-bergen,page115.html
+116,1,Avalon Old Bridge,Old Bridge,NJ,8857,"1 Avalon Way, Old Bridge, NJ 08857",https://www.avaloncommunities.com/new-jersey/old-bridge-apartments/avalon-old-bridge,page116.html
+117,1,Avalon Piscataway,Piscataway,NJ,8854,"7000 Avalon Way, Piscataway, NJ 08854",https://www.avaloncommunities.com/new-jersey/piscataway-apartments/avalon-piscataway,page117.html
+118,1,Avalon Princeton,Princeton,NJ,8540,"100 Albert Way, Princeton, NJ 08540",https://www.avaloncommunities.com/new-jersey/princeton-apartments/avalon-princeton,page118.html
+119,1,Avalon Princeton Circle,Princeton,NJ,8540,"100 Thanet Circle, Princeton, NJ 08540",https://www.avaloncommunities.com/new-jersey/princeton-apartments/avalon-princeton-circle,page119.html
+120,1,Avalon Roseland,Roseland,NJ,7068,"100 Avalon Boulevard, Roseland, NJ 07068",https://www.avaloncommunities.com/new-jersey/roseland-apartments/avalon-roseland,page120.html
+121,1,Avalon Somerville Station,Somerville,NJ,8876,"22 Robeson Street, Somerville, NJ 08876",https://www.avaloncommunities.com/new-jersey/somerville-apartments/avalon-somerville-station,page121.html
+122,1,Avalon Teaneck,Teaneck,NJ,7666,"1775 Windsor Road, Teaneck, NJ 07666",https://www.avaloncommunities.com/new-jersey/teaneck-apartments/avalon-teaneck,page122.html
+123,1,Avalon Union,Union,NJ,7083,"2400 Vauxhall Rd, Union, NJ 07083",https://www.avaloncommunities.com/new-jersey/union-apartments/avalon-union,page123.html
+124,1,Avalon Wharton,Wharton,NJ,7885,"111 East Dewey Avenue, Wharton, NJ 07885",https://www.avaloncommunities.com/new-jersey/wharton-apartments/avalon-wharton,page124.html
+125,1,eaves West Windsor,West Windsor,NJ,8550,"1000 Jamie Brooks Lane, West Windsor, NJ 08550",https://www.avaloncommunities.com/new-jersey/west-windsor-apartments/eaves-west-windsor,page125.html
+126,1,AVA DoBro,Brooklyn,NY,11201,"100 Willoughby Street, Brooklyn, NY 11201",https://www.avaloncommunities.com/new-york/brooklyn-apartments/ava-dobro,page126.html
+127,1,AVA Fort Greene,Brooklyn,NY,11201,"343 Gold Street, Brooklyn, NY 11201",https://www.avaloncommunities.com/new-york/brooklyn-apartments/ava-fort-greene,page127.html
+128,1,AVA High Line,New York,NY,10001,"525 West 28th Street, New York, NY 10001",https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line,page128.html
+129,1,Avalon Amityville,Amityville,NY,11701,"366 Broadway, Amityville, NY 11701",https://www.avaloncommunities.com/new-york/amityville-apartments/avalon-amityville,page129.html
+130,1,Avalon Bowery Place,New York,NY,10003,"11 East First Street, New York, NY 10003",https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place,page130.html
+131,1,Avalon Brooklyn Bay,Brooklyn,NY,11235,"1501 Voorhies Avenue, Brooklyn, NY 11235",https://www.avaloncommunities.com/new-york/brooklyn-apartments/avalon-brooklyn-bay,page131.html
+132,1,Avalon Clinton,New York,NY,10019,"515 West 52nd St., New York, NY 10019",https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-clinton,page132.html
+133,1,Avalon Commons,Smithtown,NY,11787,"313 Avalon Circle, Smithtown, NY 11787",https://www.avaloncommunities.com/new-york/smithtown-apartments/avalon-commons,page133.html
+134,1,Avalon Garden City,Garden City,NY,11530,"998 Stewart Avenue, Garden City, NY 11530",https://www.avaloncommunities.com/new-york/garden-city-apartments/avalon-garden-city,page134.html
+135,1,Avalon Great Neck,Great Neck,NY,11023,"240 East Shore Road, Great Neck, NY 11023",https://www.avaloncommunities.com/new-york/great-neck-apartments/avalon-great-neck,page135.html
+136,1,Avalon Harbor Isle,Island Park,NY,11558,"100 Harbor Terrace, Island Park, NY 11558",https://www.avaloncommunities.com/new-york/long-island-apartments/avalon-harbor-isle,page136.html
+137,1,Avalon Harrison,Harrison,NY,10528,"332 Halstead Avenue, Harrison, NY 10528",https://www.avaloncommunities.com/new-york/harrison-apartments/avalon-harrison,page137.html
+138,1,Avalon Huntington Station,Huntington Station,NY,11746,"1700 East 5th Street, Huntington Station, NY 11746",https://www.avaloncommunities.com/new-york/huntington-station-apartments/avalon-huntington-station,page138.html
+139,1,Avalon Melville,Melville,NY,11747,"100 Court North Drive, Melville, NY 11747",https://www.avaloncommunities.com/new-york/melville-apartments/avalon-melville,page139.html
+140,1,Avalon Midtown West,New York,NY,10019,"250 W. 50th St., New York, NY 10019",https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-midtown-west,page140.html
+141,1,Avalon Morningside Park,New York,NY,10025,"1 Morningside Drive, New York, NY 10025",https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-morningside-park,page141.html
+142,1,Avalon Riverview,Long Island City,NY,11109,"4-75 48th Avenue, Long Island City, NY 11109",https://www.avaloncommunities.com/new-york/long-island-city-apartments/avalon-riverview,page142.html
+143,1,Avalon Rockville Centre,Rockville Centre,NY,11570,"80 North Centre Ave, Rockville Centre, NY 11570",https://www.avaloncommunities.com/new-york/rockville-centre-apartments/avalon-rockville-centre,page143.html
+144,1,Avalon Somers,Baldwin Place,NY,10505,"49 Clayton Blvd, Baldwin Place, NY 10505",https://www.avaloncommunities.com/new-york/somers-apartments/avalon-somers,page144.html
+145,1,Avalon West Chelsea,New York,NY,10001,"282 11th Avenue, New York, NY 10001",https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea,page145.html
+146,1,Avalon Westbury,Westbury,NY,11590,"1299 Corporate Dr., Westbury, NY 11590",https://www.avaloncommunities.com/new-york/westbury-apartments/avalon-westbury,page146.html
+147,1,Avalon White Plains,White Plains,NY,10601,"27 Barker Avenue, White Plains, NY 10601",https://www.avaloncommunities.com/new-york/white-plains-apartments/avalon-white-plains,page147.html
+148,1,Avalon Willoughby Square,Brooklyn,NY,11201,"214 Duffield Street, Brooklyn, NY 11201",https://www.avaloncommunities.com/new-york/brooklyn-apartments/avalon-willoughby-square,page148.html
+149,1,Avalon Yonkers,Yonkers,NY,10701,"79 Alexander Street, Yonkers, NY 10701",https://www.avaloncommunities.com/new-york/yonkers-apartments/avalon-yonkers,page149.html
+150,1,AVA South End,Charlotte,NC,28203,"335 Doggett Street, Charlotte, NC 28203",https://www.avaloncommunities.com/north-carolina/charlotte-apartments/ava-south-end,page150.html
+151,1,Avalon Durham,Durham,NC,27705,"730 Rutherford St, Durham, NC 27705",https://www.avaloncommunities.com/north-carolina/durham-apartments/avalon-durham/,page151.html
+152,1,Avalon Hawk,Charlotte,NC,28203,"1932 Hawkins Street, Charlotte, NC 28203",https://www.avaloncommunities.com/north-carolina/charlotte-apartments/avalon-hawk,page152.html
+153,1,Avalon Highland Creek,Charlotte,NC,28269,"4930 Goose Creek Drive, Charlotte, NC 28269",https://www.avaloncommunities.com/north-carolina/charlotte-apartments/avalon-highland-creek,page153.html
+154,1,Avalon Mooresville,Mooresville,NC,28117,"151 Capital Avenue, Mooresville, NC 28117",https://www.avaloncommunities.com/north-carolina/mooresville-apartments/avalon-mooresville,page154.html
+155,1,Avalon South End,Charlotte,NC,28203,"2250 Hawkins Street, Charlotte, NC 28203",https://www.avaloncommunities.com/north-carolina/charlotte-apartments/avalon-south-end,page155.html
+156,1,Avalon Addison,Addison,TX,75001,"14700 Marsh Ln, Addison, TX 75001",https://www.avaloncommunities.com/texas/addison-apartments/avalon-addison,page156.html
+157,1,Avalon At Pier 121,Lewisville,TX,75056,"951 Leora Ln, Lewisville, TX 75056",https://www.avaloncommunities.com/texas/lewisville-apartments/avalon-at-pier-121,page157.html
+158,1,Avalon Frisco At Main,Frisco,TX,75033,"1801 McCord Way, Frisco, TX 75033",https://www.avaloncommunities.com/texas/frisco-apartments/avalon-frisco-at-main,page158.html
+159,1,Avalon Lakeside,Flower Mound,TX,75022,"2501 Lakeside Pkwy, Flower Mound, TX 75022",https://www.avaloncommunities.com/texas/flower-mound-apartments/avalon-lakeside,page159.html
+160,1,Avalon West Plano,Carrollton,TX,75007,"4216 Sloane Street, Carrollton, TX 75007",https://www.avaloncommunities.com/texas/carrollton-apartments/avalon-west-plano,page160.html
+161,1,AVA Ballston,Arlington,VA,22201,"4650 N Washington Blvd, Arlington, VA 22201",https://www.avaloncommunities.com/virginia/arlington-apartments/ava-ballston,page161.html
+162,1,AVA Ballston Square,Arlington,VA,22203,"850 N. Randolph St., Arlington, VA 22203",https://www.avaloncommunities.com/virginia/arlington-apartments/ava-ballston-square,page162.html
+163,1,Avalon Arlington North,Arlington,VA,22207,"2105 N. Glebe Road, Arlington, VA 22207",https://www.avaloncommunities.com/virginia/arlington-apartments/avalon-arlington-north,page163.html
+164,1,Avalon at Arlington Square,Arlington,VA,22206,"2350 26th Court South, Arlington, VA 22206",https://www.avaloncommunities.com/virginia/arlington-apartments/avalon-at-arlington-square,page164.html
+165,1,Avalon Clarendon,Arlington,VA,22201,"2800 Clarendon Blvd. #980, Arlington, VA 22201",https://www.avaloncommunities.com/virginia/arlington-apartments/avalon-clarendon,page165.html
+166,1,Avalon Courthouse Place,Arlington,VA,22201,"1320 N. Veitch St., Arlington, VA 22201",https://www.avaloncommunities.com/virginia/arlington-apartments/avalon-courthouse-place,page166.html
+167,1,Avalon Dunn Loring,Vienna,VA,22180,"2750 Gallows Road, Vienna, VA 22180",https://www.avaloncommunities.com/virginia/merrifield-apartments/avalon-dunn-loring,page167.html
+168,1,Avalon Falls Church,Falls Church,VA,22042,"6600 Colton Crawford Circle, Falls Church, VA 22042",https://www.avaloncommunities.com/virginia/falls-church-apartments/avalon-falls-church,page168.html
+169,1,Avalon Mosaic,Fairfax,VA,22031,"2987 District Avenue, Fairfax, VA 22031",https://www.avaloncommunities.com/virginia/merrifield-apartments/avalon-mosaic,page169.html
+170,1,Avalon Potomac Yard,Alexandria,VA,22305,"731 Seaton Avenue, Alexandria, VA 22305",https://www.avaloncommunities.com/virginia/alexandria-apartments/avalon-potomac-yard,page170.html
+171,1,Avalon Reston Landing,Reston,VA,20194,"12000 Cameron Pond Dr., Reston, VA 20194",https://www.avaloncommunities.com/virginia/reston-herndon-apartments/avalon-reston-landing,page171.html
+172,1,Avalon Tysons Corner,Tysons Corner,VA,22102,"1569 Onyx Drive, Tysons Corner, VA 22102",https://www.avaloncommunities.com/virginia/tysons-corner-apartments/avalon-tysons-corner,page172.html
+173,1,eaves Fair Lakes,Fairfax,VA,22033,"13116 Autumn Woods Way, Fairfax, VA 22033",https://www.avaloncommunities.com/virginia/fairfax-county-apartments/eaves-fair-lakes,page173.html
+174,1,eaves Fairfax City,Fairfax,VA,22030,"10608-E Kitty Pozer Drive, Fairfax, VA 22030",https://www.avaloncommunities.com/virginia/fairfax-county-apartments/eaves-fairfax-city,page174.html
+175,1,eaves Fairfax Towers,Falls Church,VA,22043,"2251 Pimmit Drive, Falls Church, VA 22043",https://www.avaloncommunities.com/virginia/fairfax-county-apartments/eaves-fairfax-towers,page175.html
+176,1,eaves Tysons Corner,Vienna,VA,22182,"1723 Gosnell Rd., Vienna, VA 22182",https://www.avaloncommunities.com/virginia/tysons-corner-apartments/eaves-tysons-corner,page176.html
+177,1,Archstone Redmond Lakeview,Redmond,WA,98052,"4250 W Lake Sammamish Pkwy. NE, Redmond, WA 98052",https://www.avaloncommunities.com/washington/redmond-apartments/archstone-redmond-lakeview,page177.html
+178,1,AVA Ballard,Seattle,WA,98107,"5555 14th Ave NW, Seattle, WA 98107",https://www.avaloncommunities.com/washington/seattle-apartments/ava-ballard,page178.html
+179,1,AVA Capitol Hill,Seattle,WA,98122,"1530 Belmont Ave, Seattle, WA 98122",https://www.avaloncommunities.com/washington/seattle-apartments/ava-capitol-hill,page179.html
+180,1,AVA Esterra Park,Redmond,WA,98052,"15301 NE Turing St, Redmond, WA 98052",https://www.avaloncommunities.com/washington/redmond-apartments/ava-esterra-park,page180.html
+181,1,AVA Queen Anne,Seattle,WA,98119,"330 3rd Ave West, Seattle, WA 98119",https://www.avaloncommunities.com/washington/seattle-apartments/ava-queen-anne,page181.html
+182,1,Avalon Alderwood,Lynnwood,WA,98087,"2510 164th Street SW, Lynnwood, WA 98087",https://www.avaloncommunities.com/washington/lynnwood-apartments/avalon-alderwood,page182.html
+183,1,Avalon Alderwood Place,Lynnwood,WA,98037,"18602 Alderwood Mall Parkway, Lynnwood, WA 98037",https://www.avaloncommunities.com/washington/lynnwood-apartments/avalon-alderwood-place,page183.html
+184,1,Avalon at Bear Creek,Redmond,WA,98052,"11305 183rd Place, Redmond, WA 98052",https://www.avaloncommunities.com/washington/redmond-apartments/avalon-at-bear-creek,page184.html
+185,1,Avalon Bellevue,Bellevue,WA,98004,"11000 NE 10th Street, Bellevue, WA 98004",https://www.avaloncommunities.com/washington/bellevue-apartments/avalon-bellevue,page185.html
+186,1,Avalon Belltown Towers,Seattle,WA,98121,"210 Wall Street, Seattle, WA 98121",https://www.avaloncommunities.com/washington/seattle-apartments/avalon-belltown-towers,page186.html
+187,1,Avalon Bothell Commons,Bothell,WA,98011,"12207 NE 191st Street, Bothell, WA 98011",https://www.avaloncommunities.com/washington/bothell-apartments/avalon-bothell-commons,page187.html
+188,1,Avalon Esterra Park,Redmond,WA,98052,"2690 152nd Ave NE, Redmond, WA 98052",https://www.avaloncommunities.com/washington/redmond-apartments/avalon-esterra-park,page188.html
+189,1,Avalon Meydenbauer,Bellevue,WA,98004,"10410 NE 2nd Street, Bellevue, WA 98004",https://www.avaloncommunities.com/washington/bellevue-apartments/avalon-meydenbauer,page189.html
+190,1,Avalon Newcastle Commons,Newcastle,WA,98059,"13398 Newcastle Commons Drive, Newcastle, WA 98059",https://www.avaloncommunities.com/washington/newcastle-apartments/avalon-newcastle-commons,page190.html
+191,1,Avalon North Creek,Bothell,WA,98012,"1730 196th St SE, Bothell, WA 98012",https://www.avaloncommunities.com/washington/bothell-apartments/avalon-north-creek,page191.html
+192,1,Avalon ParcSquare,Redmond,WA,98052,"16080 NE 85th Street, Redmond, WA 98052",https://www.avaloncommunities.com/washington/redmond-apartments/avalon-parcsquare,page192.html
+193,1,Avalon Towers Bellevue,Bellevue,WA,98004,"10349 NE 10th Street, Bellevue, WA 98004",https://www.avaloncommunities.com/washington/bellevue-apartments/avalon-towers-bellevue,page193.html
+194,1,eaves Redmond Campus,Redmond,WA,98052,"15606 NE 40th St.  Bldg. Z, Redmond, WA 98052",https://www.avaloncommunities.com/washington/redmond-apartments/eaves-redmond-campus,page194.html
+195,1,eaves RockMeadow,Bothell,WA,98012,"19905 Bothell-Everett Hwy, Bothell, WA 98012",https://www.avaloncommunities.com/washington/bothell-apartments/eaves-rockmeadow,page195.html
